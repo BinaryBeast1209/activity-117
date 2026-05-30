@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOLE/AI</title>
+    <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+</head>
+<body>
+    <h1>SOLE/AI</h1>
+    <button id="generate-button">Generate</button>
+    <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY"></div>
+    <script>
+        const generateButton = document.getElementById('generate-button');
+        generateButton.addEventListener('click', () => {
+            // Show the CAPTCHA modal
+            const captchaModal = document.querySelector('.h-captcha');
+            captchaModal.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
